@@ -63,7 +63,7 @@ python Streamer.py
 
 Question-Answering-Tool/
 │
-├── Streamer.py
+├── app.py
 ├── README.md
 └── .gitignore
 
